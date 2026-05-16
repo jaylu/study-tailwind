@@ -1,0 +1,86 @@
+export default [
+  {
+    slug: 'utility-first',
+    title: 'Utility-First Thinking',
+    summary: 'Understand the mental shift from writing CSS files to composing utility classes in HTML.',
+    estimatedMinutes: 8,
+  },
+  {
+    slug: 'spacing',
+    title: 'Spacing & the Box Model',
+    summary: 'Control all whitespace — margin, padding, width, and max-width — using Tailwind\'s spacing scale.',
+    estimatedMinutes: 10,
+  },
+  {
+    slug: 'typography',
+    title: 'Typography',
+    summary: 'Style headings, body copy, and meta text using Tailwind\'s type scale.',
+    estimatedMinutes: 12,
+  },
+  {
+    slug: 'colors',
+    title: 'Colors & Backgrounds',
+    summary: 'Apply Tailwind\'s color palette to text, backgrounds, borders, and gradients.',
+    estimatedMinutes: 10,
+  },
+  {
+    slug: 'flexbox',
+    title: 'Flexbox',
+    summary: 'Arrange elements in rows and columns using Tailwind\'s flex utilities.',
+    estimatedMinutes: 14,
+  },
+  {
+    slug: 'grid',
+    title: 'Grid',
+    summary: 'Create two-dimensional layouts with CSS Grid utilities.',
+    estimatedMinutes: 12,
+  },
+  {
+    slug: 'header',
+    title: 'Building the Header',
+    summary: 'Add a sticky top navigation bar with a logo, nav links, and a CTA button.',
+    estimatedMinutes: 12,
+  },
+  {
+    slug: 'hero',
+    title: 'Hero Section',
+    summary: 'Build a centered hero banner with a gradient background and two CTA buttons.',
+    estimatedMinutes: 10,
+  },
+  {
+    slug: 'card',
+    title: 'Blog Post Card',
+    summary: 'Build a reusable card with a cover image, badge, title, excerpt, and author row.',
+    estimatedMinutes: 14,
+  },
+  {
+    slug: 'card-grid',
+    title: 'Card Grid',
+    summary: 'Arrange cards into a responsive grid that adapts from one to three columns.',
+    estimatedMinutes: 10,
+  },
+  {
+    slug: 'footer',
+    title: 'Footer',
+    summary: 'Build a multi-column dark footer with links and a newsletter signup form.',
+    estimatedMinutes: 12,
+  },
+  {
+    slug: 'table',
+    title: 'Data Table',
+    summary: 'Style a data table with zebra striping, hover rows, and status badges.',
+    estimatedMinutes: 10,
+  },
+  {
+    slug: 'menu',
+    title: 'Dropdown Menu',
+    summary: 'Build a CSS-only hover-activated dropdown using group and positioning utilities.',
+    estimatedMinutes: 14,
+  },
+  {
+    slug: 'responsive',
+    title: 'Responsive Design',
+    summary: 'Make the entire blog adapt to mobile, tablet, and desktop using breakpoint prefixes.',
+    estimatedMinutes: 15,
+  },
+]
